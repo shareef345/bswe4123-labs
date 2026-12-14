@@ -1,0 +1,8 @@
+{
+  "id": "EXAM-100",
+  "course_code": "CS401",
+  "date": "2027-01-20",
+  "start_hour": 9,
+  "end_hour": 11,
+  "students": 35
+}
